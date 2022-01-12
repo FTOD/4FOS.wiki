@@ -5,6 +5,7 @@ Indeed, there are many existing drivers for Arduino and STM32 but none of them i
 
 # Choosing the libraries we use
 We have many libraries available for our screen :
-* The [Adafruit TFTLC-Library](https://github.com/adafruit/TFTLCD-Library) is providing few low-level functions (_drawPixel_, _drawHLine_, _drawVLine_...) and can be combined with the [Adafruit GFX-Library](https://github.com/adafruit/Adafruit-GFX-Library) to get more functions wich allow to draw complex shapes (_drawCircle_, _drawTriangle_, _drawBitmap_...).  
+* The [Adafruit TFTLC-Library](https://github.com/adafruit/TFTLCD-Library) is providing few low-level functions (_drawPixel_, _drawHLine_, _drawVLine_...) and can be combined with the [Adafruit GFX-Library](https://github.com/adafruit/Adafruit-GFX-Library) to get more functions wich allow to draw complex shapes (_drawCircle_, _drawTriangle_, _drawBitmap_...).
+* We have also some STM32 libraries ([martnak/STM32-ILI9341](https://github.com/martnak/STM32-ILI9341), [RobertoBenjami/stm32_graphics_display_drivers](https://github.com/RobertoBenjami/stm32_graphics_display_drivers), [abhra0897/stm32f1_ili9341_parallel](https://github.com/abhra0897/stm32f1_ili9341_parallel)).
 
 # Problems encountered
