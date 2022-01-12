@@ -6,6 +6,6 @@ Welcome to the **4FOS** page!
 # Who are we?
 We are a group of 4 students in Master SIAME at the Paul Sabatier University in Toulouse. We are working on a Gameboy console that can run Tetris. The console is based on a STM32F411CE board running a real time OS. We will display the game on an ILI9341 LCD screen and use buttons to control the tetrominos.
 
-#What is our project?
+# What is our project?
 
-#What is 4FOS?
+# What is 4FOS?
