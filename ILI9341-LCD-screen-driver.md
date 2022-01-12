@@ -1,0 +1,1 @@
+For the display, we are using an ILI9341 LCD screen. There were many existing drivers for this screen but none of them was using the LL (Low Layer) library for the STM32. So we decided to build our library own from Arduino and STM32 ones. 
