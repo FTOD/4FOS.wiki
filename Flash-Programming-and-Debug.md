@@ -1,4 +1,3 @@
-# Flash Programming and Debug
 ## Flash Programming
 STM32F411 black pill have several possible way to be programmed that can be sorted into two categories: ISP for In-System Programming and IAP for In-Application Programming. 
 
