@@ -11,5 +11,5 @@ We have many libraries available for our screen :
 We mainly use the abhra0897 library.
 
 # What have we done ?
-We took the abhra0897 library and rewrote the low level macro. These macro are used to communicate with the screen.
+We took the abhra0897 library and rewrote the low level macros. These macros are used to communicate with the screen.
 Now we are testing them but it's not easy knowing that the debug with ST-link is not working. We are using LEDs to see if it works as it should. 
