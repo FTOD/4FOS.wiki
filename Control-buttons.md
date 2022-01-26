@@ -1,6 +1,10 @@
-We decided to use EXTI to get interrupts when our GPIO are toggling (= button pressed). 
+We decided to use EXTI to get interrupts when our GPIOs are toggling (=button pressed). 
 
-## STM32Cube MX configuration
-INSERT AN SCREENSHOT
+## STM32CubeMX configuration
+
+With the STM32CubeMX tool, we can decide whether a GPIO is an input, output, ADC, I2C or SPI line. We can also set our timers and chose between the LL and HAL libraries.  
+Once everything has been configured, the tool generate the code we need to start programming (GPIOs and timers initialization functions).
+INSERT AN SCREENSHOT 
+Here you can see that we set GPIOs B0-7 to EXTI0-7. The problem is, that EXTI5-9 are on the same line, so we have to find out which GPIO turned on the line in order to find which button has been pressed. We will do that in the EXTI5-9 handler in the stm32f4xx_it.c file created by the STM32CubeMX tool.
 
 
