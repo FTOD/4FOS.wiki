@@ -8,6 +8,8 @@ We have many libraries available for our screen :
 * The [Adafruit TFTLC-Library](https://github.com/adafruit/TFTLCD-Library) is providing few low-level functions (_drawPixel_, _drawHLine_, _drawVLine_...) and can be combined with the [Adafruit GFX-Library](https://github.com/adafruit/Adafruit-GFX-Library) to get more functions wich allow to draw complex shapes (_drawCircle_, _drawTriangle_, _drawBitmap_...).
 * We have also some STM32 libraries ([martnak/STM32-ILI9341](https://github.com/martnak/STM32-ILI9341), [RobertoBenjami/stm32_graphics_display_drivers](https://github.com/RobertoBenjami/stm32_graphics_display_drivers), [abhra0897/stm32f1_ili9341_parallel](https://github.com/abhra0897/stm32f1_ili9341_parallel)).
 
-We mainly use the Adafruit TFTLC-Library and abhra0897 libraries.
+We mainly use the abhra0897 library.
 
-# Problems encountered
+# What have we done ?
+We took the abhra0897 library and rewrote the low level macro. These macro are used to communicate with the screen.
+Now we are testing them but it's not easy knowing that the debug with ST-link is not working. We are using LEDs to see if it works as it should. 
