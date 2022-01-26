@@ -9,7 +9,7 @@ INSERT AN SCREENSHOT
 
 Here you can see that we set GPIOs B0-7 to EXTI0-7. The tool will generate the stm32f4xx_it.c file in which we can modify the EXTI handlers. In these handlers, we decided to call functions that stand in main.c to make the code easier to understand.
 
-### Problem with EXTI lines
+## Problem with EXTI lines
 The problem is that EXTI5-9 are on the same line, so we have to find out which GPIO turned the line on in order to find which button has been pressed. We will do that in the EXTI5-9 handler function that we wrote in the main.c file.
 
 
