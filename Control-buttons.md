@@ -16,5 +16,5 @@ The problem is that EXTI5-9 are on the same line, so we have to find out which G
 We encounter issues using the button. Sometimes, when we push the button, it looks like we pressed it multiple times. This happens because of the button rebounce which is a well known hardware problem. It can be solved using a timer and waiting few milliseconds between 2 presses.  
 Then we have an other issue. When we press the button, it rises 2 interrupts and calls the handler 2 times. This happens because an EXTI rises an exception on rising edge AND on a falling edge. To solve that, we can set a boolean to use the handler only 1 on 2 times. 
 # What have we done ?
-We have created all the files we need for the buttons using STM32CubeMX. We manage to call the handler on a button pressing but we still have issues.
+We have created all the files we need for the buttons using STM32CubeMX. We manage to call the handler on a button pressing but we still have issues that we are working on.
 
