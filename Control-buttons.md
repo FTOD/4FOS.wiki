@@ -18,8 +18,9 @@ Then we have an other issue. When we press the button, it rises 2 interrupts and
 
 ## Real-time concerns
 We realized that calling the game function in the interruption handler would create really big time variation for a loop.  
-So we decided to use state variables. 
+So we decided to use state variables.
+### How it works ? 
+When a interruption is raised, we will only memorise which button has been pressed in a state. Of course, we disable the interruption until we handle the state. Then, in our main loop, we call a function that will look at the states and act in consequences.
 
-# What have we done ?
-We have created all the files we need for the buttons using STM32CubeMX. We manage to call the handler on a button pressing but we still have issues that we are working on.
+
 
