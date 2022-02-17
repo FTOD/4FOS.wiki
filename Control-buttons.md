@@ -20,7 +20,7 @@ Then we have an other issue. When we press the button, it rises 2 interrupts and
 We realized that calling the game function in the interruption handler would create really big time variation for a loop.  
 So we decided to use state variables.
 ### How it works ? 
-When a interruption is raised, we will only memorise which button has been pressed in a state. Of course, we disable the interruption until we handle the state (that avoid double interruptions too). Then, in our main loop, we call a function that will look at the states and act in consequences.
+When a interruption is raised, we will only memorise which button has been pressed in a state. Of course, we disable the interruption until we handle the state (that avoids double interruptions too). Then, in our main loop, we call a function that will look at the states and act in consequences.
 
 
 
