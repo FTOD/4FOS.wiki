@@ -10,6 +10,4 @@ We have many libraries available for our screen :
 
 We mainly use the Adafruit TFTLC-Library.
 
-# What have we done ?
-We took the Adafruit TFTLC-Library and rewrote all the necessary functions for our project using the LL library. These functions are used to communicate with the screen and do some basic displays (fillScreen, fillRect, drawVLine...).
-Now we are testing them but it's not easy knowing that the debug with ST-link is not working. We are using LEDs to see if it works as it should. 
+# Changing the low layer 
