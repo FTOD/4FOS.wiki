@@ -9,4 +9,4 @@ To implement the speed of the game we use a timer that will make the current pie
 
 # Saving best score
 
-After each game we compare the score of the game and the best score which is saved in the flash memory of the card, then we save the best into the same space of the flash memory.
+After each game we compare the score of the game and the best score which is saved in the flash memory of the card, then we save the best into the same space of the flash memory. We used functions that we found usefull to use in this github : https://github.com/controllerstech/STM32/tree/master/FLASH_PROGRAM/F4%20SERIES
