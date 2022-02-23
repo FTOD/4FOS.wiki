@@ -1,7 +1,7 @@
 # Playing Tetris with our OS
 
 We have a function for each direction buttons, A, B (UP to drop the current piece to the bottom, DOWN to move the current piece down, LEFT to move the current piece to left, RIGHT to move the current piece to right, A to rotate the current piece right and B to rotate the current piece left). 
-Thanks to our OS we know that when a button is pushed it will raise an interruption, and then for each of these interruptions we know what funtion of the game we have to launch.
+To understand how we know which button has been pressed you can look at the section "How it works ?" in Control buttons.
 
 # Speeding up game and randomizing pieces
 
