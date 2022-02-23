@@ -1,7 +1,7 @@
 # Playing Tetris with our OS
 
 We have a function for each direction buttons, A, B (UP to drop the current piece to the bottom, DOWN to move the current piece down, LEFT to move the current piece to left, RIGHT to move the current piece to right, A to rotate the current piece right and B to rotate the current piece left). 
-To understand how we know which button has been pressed you can look at the subsection "How it works ?" in [Control buttons](https://github.com/FTOD/4FOS/wiki/Control-buttons#how-it-works-).
+To understand how we know which button has been pressed you can look at the subsection "How it works ?" in [cbuttons](https://github.com/FTOD/4FOS/wiki/Control-buttons#how-it-works-).
 
 # Speeding up game and randomizing pieces
 
