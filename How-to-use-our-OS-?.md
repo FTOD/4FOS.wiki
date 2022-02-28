@@ -9,4 +9,4 @@ For the screen display, we rewrote some basic functions (primitives can be found
 
 # Using the buttons
 For the game controls, we wrote buttons function (primitives can be found in _os.h_) : 
-* **set[button]function()**
+* **set**[button]**function()**
