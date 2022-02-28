@@ -8,6 +8,14 @@ We have many libraries available for our screen :
 * The [Adafruit TFTLC-Library](https://github.com/adafruit/TFTLCD-Library) is providing few low-level functions (_drawPixel_, _drawHLine_, _drawVLine_...) and can be combined with the [Adafruit GFX-Library](https://github.com/adafruit/Adafruit-GFX-Library) to get more functions wich allow to draw complex shapes (_drawCircle_, _drawTriangle_, _drawBitmap_...).
 * We have also some STM32 libraries ([martnak/STM32-ILI9341](https://github.com/martnak/STM32-ILI9341), [RobertoBenjami/stm32_graphics_display_drivers](https://github.com/RobertoBenjami/stm32_graphics_display_drivers), [abhra0897/stm32f1_ili9341_parallel](https://github.com/abhra0897/stm32f1_ili9341_parallel)).
 
-We mainly use the Adafruit TFTLC-Library.
+# Writing the driver
+In order to write our driver we mainly used the Adafruit TFTLC-Library which is writen in C++ for arduino.
+We first translated the "low layer" functions.
+ - write8(int value) : write 8 bits on the data pins.
+ - delay(int x) : wait x ms.
+ - delayMicrosecond(int x) : wait x μs
+ - WRSrobe() : make the WR pin strobe.
+Once these "low layer" functions translated we almost just had to copy paste the other functions from the Adafruit TFTLC-Library. 
 
-# Changing the low layer 
+
+
