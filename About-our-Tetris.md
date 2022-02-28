@@ -1,4 +1,4 @@
-For the Tetris game, we found an (online tutorial)[https://tfeysal.wordpress.com/2011/01/10/programmer-un-tetris-en-c-partie-1/] but it wasn't full. So we followed it and finished it. At this point, the Tetris game was in C++, so we wrote it in C for an easier integration.  
+For the Tetris game, we found an [online tutorial](https://tfeysal.wordpress.com/2011/01/10/programmer-un-tetris-en-c-partie-1/) but it wasn't full. So we followed it and finished it. At this point, the Tetris game was in C++, so we wrote it in C for an easier integration.  
 
 # Playing Tetris with our OS
 
