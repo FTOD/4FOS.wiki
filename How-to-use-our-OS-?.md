@@ -12,4 +12,5 @@ For the screen display, we rewrote some basic functions (primitives can be found
 
 # Using the buttons
 For the game controls, we wrote buttons function (primitives can be found in _os.h_) : 
-* **set**[button]**function()** : there is one function for each button. You have to give it a pointer to the function you want to call for this button.
+* **set**[button]**function()** : there is one function for each button. You have to give it a pointer to the function you want to call for this button. **emptyFunc()** can be used to turn of a button.
+* 
