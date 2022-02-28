@@ -13,7 +13,7 @@ In order to write our driver we mainly used the Adafruit TFTLC-Library which is 
 We first translated the "low layer" functions.
  - write8(int value) : write 8 bits on the data pins.
  - delay(int x) : wait x ms.
- - delayMicrosecond(int x) : wait x μs
+ - delayMicrosecond(int x) : wait x μs.
  - WRSrobe() : make the WR pin strobe.
 
 Once these "low layer" functions translated we almost just had to copy paste the other functions from the Adafruit TFTLC-Library. 
