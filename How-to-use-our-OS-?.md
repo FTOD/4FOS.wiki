@@ -17,5 +17,5 @@ For the game controls, we wrote buttons function (primitives can be found in _os
 
 # Using the synchronisation 
 To synchronize your program, we wrote 2 functions (primitives can be found in _os.h_) : 
-* **setSync()** : set the synchronization time (in microseconds). You can go from 1 to 65 535.
+* **setSync()** : set the synchronization time (in microseconds). You can go from 1 to 65535.
 * **sync()** : will wait that the setted time passed since last synchronization.
