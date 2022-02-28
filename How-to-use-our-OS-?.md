@@ -12,5 +12,10 @@ For the screen display, we rewrote some basic functions (primitives can be found
 
 # Using the buttons
 For the game controls, we wrote buttons function (primitives can be found in _os.h_) : 
-* **set**[button]**function()** : there is one function for each button. You have to give it a pointer to the function you want to call for this button. **emptyFunc()** can be used to turn of a button.
-* 
+* **set**[button]**function()** : there is one function for each button. You have to give it a pointer to the function you want to call for this button. **emptyFunc()** can be used to turn off a button.
+* **SystemCheckUp()** : must be called whenever you want to perform the pressed buttons actions. We recommand to use it one time per game loop for maximum reactivity.
+
+# Using the synchronisation 
+To synchronize your program, we wrote 2 functions (primitives can be found in _os.h_) : 
+* **setSync()** : set the synchronization time (in microseconds). You can go from 1 to 65
+* **sync()** : will wait that the setted time passed since last synchronization.
