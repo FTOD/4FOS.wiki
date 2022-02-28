@@ -1,9 +1,9 @@
 Welcome to the **4FOS** page!  
 # Summary
-1. [Flash-Programming-and-Debug](https://github.com/FTOD/4FOS/wiki/Flash-Programming-and-Debug)
-2. [LCD screen driver](https://github.com/FTOD/4FOS/wiki/ILI9341-LCD-screen-driver)
-3. [Control buttons](https://github.com/FTOD/4FOS/wiki/Control-buttons)
-4. [Our Tetris game](https://github.com/FTOD/4FOS/wiki/About-our-Tetris)
+1. [Flash Programming and Debug](https://github.com/FTOD/4FOS/wiki/Flash-Programming-and-Debug)
+2. [LCD Screen Driver](https://github.com/FTOD/4FOS/wiki/ILI9341-LCD-screen-driver)
+3. [Control Buttons](https://github.com/FTOD/4FOS/wiki/Control-buttons)
+4. [Our Tetris Game](https://github.com/FTOD/4FOS/wiki/About-our-Tetris)
 5. [Tutorial for our OS](https://github.com/FTOD/4FOS/wiki/How-to-use-our-OS-%3F)
 # Who are we?
 We are a 4 students in Master SIAME at the Paul Sabatier University in Toulouse. For our last semester we have to work on a group project. So we teamed up and created the "4 Fantastiques" group.
