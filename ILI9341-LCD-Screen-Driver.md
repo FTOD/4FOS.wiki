@@ -17,6 +17,6 @@ We first translated the "low layer" functions.
  - WRSrobe() : make the WR pin strobe.
 
 Once these "low layer" functions translated we almost just had to copy paste the other functions from the Adafruit TFTLC-Library. 
-
+DrawChar() and DrawText() are the only fontions for xhich we didn't use the Adafruit libraries but the library from martnak insteed [martnak/STM32-ILI9341](https://github.com/martnak/STM32-ILI9341).
 
 
